@@ -1,0 +1,13 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.task-text {
+    cursor: pointer;
+    flex-grow: 1; /* Ensures the text takes up space so it's clickable */
+}
+
+/* Optional: Smooth transition for marking tasks */
+.text-decoration-line-through {
+    transition: all 0.3s ease;
+}
